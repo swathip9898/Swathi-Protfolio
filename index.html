@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-palette="emerald-indigo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swathi P — Senior Project Manager &amp; Technical Delivery</title>
+  <meta
+    name="description"
+    content="Portfolio of Swathi P, Senior Project Manager specializing in Shopify, React, Flutter, and Next.js web and mobile applications across Autumn Tech Worx, Marmeto, and Geeksynergy Technologies."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Animated Translucent Ambient Mesh Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1" data-parallax="0.12"></div>
+    <div class="orb orb-2" data-parallax="-0.1"></div>
+    <div class="orb orb-3" data-parallax="0.08"></div>
+    <div class="orb orb-4" data-parallax="-0.06"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Floating Translucent Glass Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Swathi P Home">
+        <span class="brand-mark">
+          <span>SP</span>
+        </span>
+        <span class="brand-text">Swathi P</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#overview" data-nav="overview" class="is-active">Overview</a>
+        <a href="#brands" data-nav="brands">Brands</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#toolkit" data-nav="toolkit">Skills</a>
+        <a href="#education" data-nav="education">Education</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Color Palette Switcher -->
+        <div class="palette-picker" role="group" aria-label="Color palette">
+          <button
+            type="button"
+            class="palette-dot is-selected"
+            data-set-palette="emerald-indigo"
+            title="Emerald & Indigo (Semantic)"
+            aria-label="Emerald and Indigo palette"
+          ></button>
+          <button
+            type="button"
+            class="palette-dot"
+            data-set-palette="champagne-rose"
+            title="Champagne & Rose Gold"
+            aria-label="Champagne and Rose Gold palette"
+          ></button>
+          <button
+            type="button"
+            class="palette-dot"
+            data-set-palette="cyan-violet"
+            title="Cyan & Electric Violet"
+            aria-label="Cyan and Electric Violet palette"
+          ></button>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Switch light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a
+          href="assets/Swathi_P_Resume.pdf"
+          download="Swathi_P_Resume.pdf"
+          class="btn btn-glass btn-sm header-resume-btn"
+          data-resume-download
+          title="Download Resume PDF"
+        >
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <a href="#contact" class="btn btn-glow btn-sm">Let’s Connect</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#overview">Overview</a>
+      <a href="#brands">Brands</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#toolkit">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/Swathi_P_Resume.pdf" download="Swathi_P_Resume.pdf" data-resume-download>Download Resume (PDF)</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="overview">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content reveal reveal-left">
+            <div class="hero-identity-row">
+              <!-- Profile Portrait Frame (ready for Swathi's photo) -->
+              <div class="profile-avatar-ring" id="profileAvatarSlot" title="Profile photo slot">
+                <img
+                  src="assets/profile.jpg"
+                  alt="Swathi P"
+                  class="profile-avatar-img"
+                  id="profileAvatarImg"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                />
+                <span class="profile-avatar-fallback" aria-hidden="true">SP</span>
+              </div>
+
+              <div class="status-badge">
+                <span class="status-pulse" aria-hidden="true"></span>
+                <span>Senior Project Manager · Autumn Tech Worx</span>
+              </div>
+            </div>
+
+            <h1 class="hero-title">
+              Hi, I’m <span class="gradient-text">Swathi P</span>
+            </h1>
+            <p class="hero-subtitle">
+              Technical Project Manager delivering
+              <span class="rotator-pill">
+                <span class="rotator-text" id="specialtyRotator">Shopify &amp; eCommerce</span>
+              </span>
+              from discovery to launch.
+            </p>
+            <p class="hero-lead">
+              Results-driven Project Manager with <strong>7 years</strong> of overall experience driving end-to-end delivery across
+              <span class="inline-semantic inline-ecom">Shopify &amp; eCommerce</span> storefronts and
+              <span class="inline-semantic inline-app">Web &amp; Mobile Applications</span>—aligning engineering, design, and QA teams for high-performing digital experiences.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-glow">
+                <span>Explore Brands</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M5 12h14M13 5l7 7-7 7"></path>
+                </svg>
+              </a>
+              <a
+                href="assets/Swathi_P_Resume.pdf"
+                download="Swathi_P_Resume.pdf"
+                class="btn btn-glass"
+                data-resume-download
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Resume</span>
+              </a>
+              <a href="#experience" class="btn btn-glass">Career Timeline</a>
+            </div>
+
+            <div class="quick-contact-row">
+              <button type="button" class="copy-chip" data-copy="swathipshetty0505@gmail.com" title="Copy email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>swathipshetty0505@gmail.com</span>
+                <span class="copy-tag">Copy</span>
+              </button>
+
+              <button type="button" class="copy-chip" data-copy="+91 8147168081" title="Copy phone number">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>+91 8147168081</span>
+                <span class="copy-tag">Copy</span>
+              </button>
+            </div>
+          </div>
+
+          <aside class="hero-glass-card tilt-card glass-panel reveal reveal-right" aria-label="Career Snapshot">
+            <div class="card-glow-border" aria-hidden="true"></div>
+            <div class="card-header-row">
+              <span class="card-eyebrow">Delivery Impact</span>
+              <span class="pill pill-gold">B.E. CSE · 7 Yrs Exp</span>
+            </div>
+
+            <div class="stats-grid">
+              <div class="stat-box stat-gold">
+                <div class="stat-value" data-count="7">7</div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-value" data-count="47" id="statTotalProjects">47</div>
+                <div class="stat-label">Brands &amp; Apps</div>
+              </div>
+              <button type="button" class="stat-box stat-interactive stat-ecom" data-track-jump="ecommerce" title="Filter Shopify & eCommerce projects">
+                <div class="stat-value" data-count="27" id="statEcommerceCount">27</div>
+                <div class="stat-label">Shopify &amp; eCommerce ↗</div>
+              </button>
+              <button type="button" class="stat-box stat-interactive stat-app" data-track-jump="webapp" title="Filter Web & Mobile Apps">
+                <div class="stat-value" data-count="20" id="statAppsCount">20</div>
+                <div class="stat-label">Web &amp; Mobile Apps ↗</div>
+              </button>
+            </div>
+
+            <div class="mini-brand-strip">
+              <span class="mini-strip-label">Featured Brands (Click to Inspect)</span>
+              <div class="mini-logos" id="heroMiniLogos"></div>
+            </div>
+
+            <div class="focus-list">
+              <div class="focus-item">
+                <span class="check-icon check-ecom" aria-hidden="true">✦</span>
+                <span>Shopify Custom Themes, Apps &amp; CRO</span>
+              </div>
+              <div class="focus-item">
+                <span class="check-icon check-app" aria-hidden="true">✦</span>
+                <span>React · Next.js · Flutter Web &amp; Mobile Apps</span>
+              </div>
+              <div class="focus-item">
+                <span class="check-icon check-gold" aria-hidden="true">✦</span>
+                <span>Agile/Scrum · Jira · AWS · MongoDB · JMeter</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Brand Logo Marquee -->
+    <section class="brands-marquee-section" id="brands" aria-label="Brands and platforms delivered">
+      <div class="container">
+        <div class="marquee-header reveal reveal-up">
+          <span class="section-eyebrow">Brand &amp; Platform Showcase</span>
+          <h2>Brands &amp; Products Delivered</h2>
+          <p>
+            Color-coded by delivery track: <span class="legend-dot legend-ecom"></span>Shopify &amp; eCommerce &nbsp;·&nbsp; <span class="legend-dot legend-app"></span>Web &amp; Mobile Apps. Hover to pause or click any logo.
+          </p>
+        </div>
+      </div>
+
+      <div class="marquee-wrapper reveal reveal-scale">
+        <div class="marquee-track marquee-left" id="marqueeRow1"></div>
+      </div>
+      <div class="marquee-wrapper marquee-wrapper-second reveal reveal-scale">
+        <div class="marquee-track marquee-right" id="marqueeRow2"></div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal reveal-up">
+          <span class="section-eyebrow">Career Journey</span>
+          <h2>Experience &amp; Leadership Timeline</h2>
+          <p>
+            End-to-end technical project management across three product and eCommerce engineering organizations from Nov 2020 to present.
+          </p>
+        </div>
+
+        <div class="experience-timeline">
+          <article class="exp-card exp-card-current tilt-card glass-panel reveal reveal-up" style="--stagger: 0ms">
+            <div class="exp-top">
+              <div>
+                <div class="exp-badge-row">
+                  <span class="pill pill-live">● Current Role</span>
+                  <span class="pill pill-gold">March 2026 – Present</span>
+                </div>
+                <h3>Autumn Tech Worx</h3>
+                <p class="exp-role role-ecom">Senior Project Manager</p>
+              </div>
+            </div>
+            <ul class="exp-bullets">
+              <li>Directed Shopify development projects focused on scalable, high-performing eCommerce solutions.</li>
+              <li>Managed the end-to-end project lifecycle from requirement gathering to deployment and maintenance.</li>
+              <li>Coordinated with technical teams for custom theme development and Shopify app integrations.</li>
+              <li>Improved operational efficiency by introducing structured workflows and documentation practices.</li>
+              <li>Maintained strong client relationships through regular updates, demos, and feedback loops.</li>
+            </ul>
+            <div class="exp-footer-row">
+              <div class="exp-highlights">
+                <span class="tag">Shopify</span>
+                <span class="tag">Custom Themes</span>
+                <span class="tag">App Integrations</span>
+              </div>
+              <button type="button" class="text-link-btn" data-track-jump="ecommerce">View eCommerce →</button>
+            </div>
+          </article>
+
+          <article class="exp-card tilt-card glass-panel reveal reveal-up" style="--stagger: 120ms">
+            <div class="exp-top">
+              <div>
+                <div class="exp-badge-row">
+                  <span class="pill">Previous Role</span>
+                  <span class="pill">May 2025 – Feb 2026</span>
+                </div>
+                <h3>Marmeto</h3>
+                <p class="exp-role role-ecom">Project Manager</p>
+              </div>
+            </div>
+            <ul class="exp-bullets">
+              <li>Managed multiple Shopify-based eCommerce projects, including store setup, customization, and third-party integrations.</li>
+              <li>Translated client business requirements into functional, conversion-focused Shopify solutions.</li>
+              <li>Led theme customization, app integrations, and storefront performance optimization initiatives.</li>
+              <li>Partnered closely with developers and designers to enhance UX/UI and conversion rates while managing risk and post-launch support.</li>
+            </ul>
+            <div class="exp-footer-row">
+              <div class="exp-highlights">
+                <span class="tag">Shopify Stores</span>
+                <span class="tag">UX/UI &amp; CRO</span>
+                <span class="tag">Risk Management</span>
+              </div>
+              <button type="button" class="text-link-btn" data-track-jump="ecommerce">View eCommerce →</button>
+            </div>
+          </article>
+
+          <article class="exp-card tilt-card glass-panel reveal reveal-up" style="--stagger: 240ms">
+            <div class="exp-top">
+              <div>
+                <div class="exp-badge-row">
+                  <span class="pill pill-app">4.5 Years</span>
+                  <span class="pill">Nov 2020 – April 2025</span>
+                </div>
+                <h3>Geeksynergy Technologies</h3>
+                <p class="exp-role role-app">Project Manager</p>
+              </div>
+            </div>
+            <ul class="exp-bullets">
+              <li>Led end-to-end delivery of web and mobile applications using React, Flutter, and Next.js aligned with business goals and timelines.</li>
+              <li>Managed cross-functional teams including frontend, backend, and mobile developers, designers, and QA engineers.</li>
+              <li>Implemented Agile/Scrum methodologies to improve sprint planning, task tracking, and delivery efficiency.</li>
+              <li>Collaborated with stakeholders on scope, requirements, and technical architecture while overseeing scalability and reducing delivery timelines.</li>
+            </ul>
+            <div class="exp-footer-row">
+              <div class="exp-highlights">
+                <span class="tag">React</span>
+                <span class="tag">Flutter</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">Agile / Scrum</span>
+              </div>
+              <button type="button" class="text-link-btn link-app" data-track-jump="webapp">View Web &amp; Apps →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Portfolio Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading section-heading-row reveal reveal-up">
+          <div>
+            <span class="section-eyebrow">Project Portfolio</span>
+            <h2>Delivered Brands &amp; Applications</h2>
+            <p>
+              Filter by delivery track, switch between grid &amp; compact views, or click any card to browse the interactive brand deck.
+            </p>
+          </div>
+          <div class="project-counter glass-panel" id="projectCounter" aria-live="polite">
+            Showing 47 projects
+          </div>
+        </div>
+
+        <div class="projects-toolbar reveal reveal-up">
+          <div class="filter-tabs glass-panel" id="filterTabs" role="tablist" aria-label="Filter projects by track">
+            <div class="filter-glider" id="filterGlider" aria-hidden="true"></div>
+            <button type="button" class="filter-tab active" data-track="all" role="tab" aria-selected="true">
+              All Projects <span class="tab-count" id="countAll">47</span>
+            </button>
+            <button type="button" class="filter-tab" data-track="ecommerce" role="tab" aria-selected="false">
+              Shopify &amp; eCommerce <span class="tab-count" id="countEcommerce">27</span>
+            </button>
+            <button type="button" class="filter-tab" data-track="webapp" role="tab" aria-selected="false">
+              Web &amp; Mobile Apps <span class="tab-count" id="countWebApp">20</span>
+            </button>
+          </div>
+
+          <div class="toolbar-right">
+            <div class="search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input
+                type="search"
+                id="projectSearch"
+                placeholder="Search brand, sector, or app..."
+                aria-label="Search brands and projects"
+              />
+            </div>
+
+            <div class="view-toggle glass-panel" role="group" aria-label="Layout view mode">
+              <button type="button" class="view-btn active" data-view="grid" title="Grid View" aria-label="Grid view">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+              </button>
+              <button type="button" class="view-btn" data-view="compact" title="Compact List View" aria-label="Compact list view">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="8" y1="6" x2="21" y2="6"></line>
+                  <line x1="8" y1="12" x2="21" y2="12"></line>
+                  <line x1="8" y1="18" x2="21" y2="18"></line>
+                  <circle cx="4" cy="6" r="1"></circle>
+                  <circle cx="4" cy="12" r="1"></circle>
+                  <circle cx="4" cy="18" r="1"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+
+        <div class="empty-state glass-panel" id="emptyState" hidden>
+          <p>No projects match your current filter. Try clearing the search query.</p>
+          <button type="button" class="btn btn-glass btn-sm" id="resetFiltersBtn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills & Toolkit Section -->
+    <section class="section" id="toolkit">
+      <div class="container">
+        <div class="toolkit-hero-row">
+          <div class="section-heading reveal reveal-left">
+            <span class="section-eyebrow">Technical Skills &amp; Toolkit</span>
+            <h2>Engineering, eCommerce &amp; Delivery Stack</h2>
+            <p>
+              Hands-on command of project management platforms, eCommerce &amp; frontend technologies, databases, cloud infrastructure, testing, and AI workflows.
+            </p>
+          </div>
+
+          <div class="mascot-glass-card glass-panel tilt-card reveal reveal-right">
+            <img
+              src="assets/tpm-mascot.jpg"
+              alt="Technical Project Manager illustrated character with project plan, QA checklist, and AWS"
+              class="mascot-img"
+            />
+          </div>
+        </div>
+
+        <div class="skill-categories" id="skillCategories"></div>
+      </div>
+    </section>
+
+    <!-- Education & Languages Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading reveal reveal-up">
+          <span class="section-eyebrow">Background</span>
+          <h2>Academic Qualifications &amp; Languages</h2>
+        </div>
+
+        <div class="edu-lang-grid">
+          <div class="edu-card glass-panel reveal reveal-left">
+            <h3>Academic Qualifications</h3>
+            <div class="edu-list">
+              <div class="edu-item">
+                <span class="edu-year">2021</span>
+                <div>
+                  <h4>B.E. in Computer Science &amp; Engineering</h4>
+                  <p>Impact College of Engineering and Applied Science · CGPA: 7.2</p>
+                </div>
+              </div>
+              <div class="edu-item">
+                <span class="edu-year">2016</span>
+                <div>
+                  <h4>Intermediate / PUC</h4>
+                  <p>JVS Girls College · 59.9%</p>
+                </div>
+              </div>
+              <div class="edu-item">
+                <span class="edu-year">2014</span>
+                <div>
+                  <h4>SSLC</h4>
+                  <p>Seventh-Day Adventist High School · 55.9%</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lang-card glass-panel reveal reveal-right">
+            <h3>Languages</h3>
+            <p class="lang-sub">Fluent cross-functional &amp; stakeholder communication across regional and global teams.</p>
+            <div class="lang-pills">
+              <div class="lang-pill">
+                <span class="lang-dot"></span>
+                <span>English</span>
+              </div>
+              <div class="lang-pill">
+                <span class="lang-dot"></span>
+                <span>Kannada</span>
+              </div>
+              <div class="lang-pill">
+                <span class="lang-dot"></span>
+                <span>Hindi</span>
+              </div>
+              <div class="lang-pill">
+                <span class="lang-dot"></span>
+                <span>Telugu</span>
+              </div>
+            </div>
+
+            <div class="core-strengths">
+              <span class="mini-strip-label">Core Delivery Strengths</span>
+              <div class="exp-highlights">
+                <span class="tag">Agile / Scrum</span>
+                <span class="tag">Stakeholder Management</span>
+                <span class="tag">Shopify Architecture</span>
+                <span class="tag">Conversion Optimization</span>
+                <span class="tag">Risk Mitigation</span>
+                <span class="tag">Release Governance</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal reveal-left">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2>Let’s Build &amp; Ship Your Next Big Product</h2>
+            <p>
+              Looking for a Senior Technical Project Manager experienced across Shopify eCommerce and React, Flutter &amp; Next.js applications? Reach out directly.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card glass-panel">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:swathipshetty0505@gmail.com">swathipshetty0505@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn-sm" data-copy="swathipshetty0505@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-card glass-panel">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+918147168081">+91 8147168081</a>
+                </div>
+                <button type="button" class="copy-btn-sm" data-copy="+91 8147168081">Copy</button>
+              </div>
+
+              <div class="contact-card glass-panel">
+                <div class="contact-card-icon contact-card-icon-app" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                  </svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="contact-label">Resume (PDF)</span>
+                  <span class="resume-file-label">Swathi_P_Resume.pdf</span>
+                </div>
+                <div class="resume-card-actions">
+                  <a href="assets/Swathi_P_Resume.pdf" target="_blank" rel="noopener" class="copy-btn-sm">View</a>
+                  <a href="assets/Swathi_P_Resume.pdf" download="Swathi_P_Resume.pdf" class="copy-btn-sm copy-btn-accent" data-resume-download>Download</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form glass-panel reveal reveal-right" id="contactForm">
+            <h3>Send a Quick Message</h3>
+            <p class="form-sub">Opens your email client pre-addressed to Swathi P.</p>
+            <div class="form-field">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="senderName" placeholder="Your name" required />
+            </div>
+            <div class="form-field">
+              <label for="senderSubject">Subject</label>
+              <input type="text" id="senderSubject" name="senderSubject" placeholder="Senior TPM Role / Project Inquiry" required />
+            </div>
+            <div class="form-field">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="senderMessage" rows="4" placeholder="Tell me about your team or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-glow btn-full">Compose Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Swathi P · Senior Technical Project Manager</p>
+      <div class="footer-links">
+        <a href="mailto:swathipshetty0505@gmail.com">swathipshetty0505@gmail.com</a>
+        <span>·</span>
+        <a href="tel:+918147168081">+91 8147168081</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top -->
+  <button type="button" class="back-to-top glass-panel" id="backToTop" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+      <path d="M12 19V5M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <!-- Interactive Brand Spotlight Modal Deck -->
+  <div class="modal-backdrop" id="brandModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalBrandTitle">
+    <div class="modal-card glass-panel">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+      <div class="modal-top-row">
+        <div class="modal-logo-wrap" id="modalLogoWrap"></div>
+        <span class="modal-counter" id="modalCounter">1 / 42</span>
+      </div>
+      <div class="modal-badges" id="modalBadges"></div>
+      <h3 id="modalBrandTitle"></h3>
+      <p class="modal-org" id="modalBrandOrg"></p>
+      <p class="modal-desc" id="modalBrandDesc"></p>
+      <div class="modal-tools" id="modalTools"></div>
+      <div class="modal-nav-row">
+        <button type="button" class="btn btn-glass btn-sm" id="modalPrevBtn">← Previous</button>
+        <button type="button" class="btn btn-glow btn-sm" id="modalNextBtn">Next Brand →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
