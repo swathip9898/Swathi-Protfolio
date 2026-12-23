@@ -135,7 +135,9 @@ const SKILL_CATEGORIES = [
       { name: "Git & GitHub", color: "#cbd5e1", svg: makeSkillIcon("#0F172A", "#F8FAFC", "GIT") },
       { name: "Postman", color: "#fb923c", svg: makeSkillIcon("#431407", "#FDBA74", "PM") },
       { name: "VS Code", color: "#38bdf8", svg: makeSkillIcon("#0F243B", "#38BDF8", "VS") },
-      { name: "AI Tools", color: "#a855f7", svg: makeSkillIcon("#23123A", "#D8B4FE", "AI") },
+      { name: "ChatGPT", color: "#10a37f", svg: makeSkillIcon("#064E3B", "#6EE7B7", "GPT") },
+      { name: "Claude", color: "#d97757", svg: makeSkillIcon("#431407", "#FDBA74", "CLD") },
+      { name: "Antigravity", color: "#a855f7", svg: makeSkillIcon("#23123A", "#D8B4FE", "AGY") },
     ],
   },
   {
