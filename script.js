@@ -32,10 +32,9 @@ function makeLogoSvg({ bg1, bg2, shape, text, textColor = "#ffffff", accent = "#
 }
 
 const PROJECTS = [
-  // Shopify & eCommerce (26)
+  // Shopify & eCommerce (25)
   { name: "boAt", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Consumer Audio · Web & App", color: "#e11d48", glow: "rgba(225, 29, 72, 0.38)", logo: { bg1: "#18181b", bg2: "#9f1239", shape: "triangle", accent: "#fb7185", text: "A" } },
-  { name: "Forever52 Web", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Cosmetics & Beauty · Web", color: "#eab308", glow: "rgba(234, 179, 8, 0.35)", logo: { bg1: "#1c1917", bg2: "#422006", shape: "monogram", accent: "#fde047", textColor: "#fde047", text: "F52" } },
-  { name: "Forever52 App", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Cosmetics & Beauty · App", color: "#f59e0b", glow: "rgba(245, 158, 11, 0.35)", logo: { bg1: "#713f12", bg2: "#1c1917", shape: "monogram", accent: "#fef08a", textColor: "#ffffff", text: "F52" } },
+  { name: "Forever52", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Cosmetics & Beauty · Web & App", color: "#eab308", glow: "rgba(234, 179, 8, 0.35)", logo: { bg1: "#1c1917", bg2: "#422006", shape: "monogram", accent: "#fde047", textColor: "#fde047", text: "F52" } },
   { name: "GKB", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Eyewear & Optical", color: "#3b82f6", glow: "rgba(59, 130, 246, 0.38)", logo: { bg1: "#1e3a8a", bg2: "#2563eb", shape: "lens", accent: "#93c5fd", text: "GKB" } },
   { name: "Jawa", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Heritage Motorcycles", color: "#dc2626", glow: "rgba(220, 38, 38, 0.38)", logo: { bg1: "#450a0a", bg2: "#991b1b", shape: "shield", accent: "#fca5a5", text: "JW" } },
   { name: "BSA", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Classic Motorcycles", color: "#b91c1c", glow: "rgba(185, 28, 28, 0.38)", logo: { bg1: "#7f1d1d", bg2: "#18181b", shape: "shield", accent: "#fde047", text: "BSA" } },
@@ -688,7 +687,7 @@ function startSpecialtyRotator() {
     "React & Next.js Apps",
     "Flutter Mobile Products",
     "Agile Release Governance",
-    "46 Shipped Digital Brands",
+    "45 Shipped Digital Brands",
   ];
   let idx = 0;
   setInterval(() => {
