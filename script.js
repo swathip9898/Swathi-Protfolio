@@ -32,9 +32,8 @@ function makeLogoSvg({ bg1, bg2, shape, text, textColor = "#ffffff", accent = "#
 }
 
 const PROJECTS = [
-  // Shopify & eCommerce (22)
-  { name: "boAt Web", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Consumer Audio · Web", color: "#e11d48", glow: "rgba(225, 29, 72, 0.38)", logo: { bg1: "#18181b", bg2: "#9f1239", shape: "triangle", accent: "#fb7185", text: "A" } },
-  { name: "boAt App", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Consumer Audio · Mobile App", color: "#f43f5e", glow: "rgba(244, 63, 94, 0.38)", logo: { bg1: "#881337", bg2: "#18181b", shape: "triangle", accent: "#ffffff", text: "A" } },
+  // Shopify & eCommerce (26)
+  { name: "boAt", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Consumer Audio · Web & App", color: "#e11d48", glow: "rgba(225, 29, 72, 0.38)", logo: { bg1: "#18181b", bg2: "#9f1239", shape: "triangle", accent: "#fb7185", text: "A" } },
   { name: "Forever52 Web", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Cosmetics & Beauty · Web", color: "#eab308", glow: "rgba(234, 179, 8, 0.35)", logo: { bg1: "#1c1917", bg2: "#422006", shape: "monogram", accent: "#fde047", textColor: "#fde047", text: "F52" } },
   { name: "Forever52 App", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Cosmetics & Beauty · App", color: "#f59e0b", glow: "rgba(245, 158, 11, 0.35)", logo: { bg1: "#713f12", bg2: "#1c1917", shape: "monogram", accent: "#fef08a", textColor: "#ffffff", text: "F52" } },
   { name: "GKB", track: "ecommerce", trackLabel: "Shopify & eCommerce", sector: "Eyewear & Optical", color: "#3b82f6", glow: "rgba(59, 130, 246, 0.38)", logo: { bg1: "#1e3a8a", bg2: "#2563eb", shape: "lens", accent: "#93c5fd", text: "GKB" } },
@@ -93,59 +92,67 @@ function makeSkillIcon(bg, fg, label) {
 
 const SKILL_CATEGORIES = [
   {
-    title: "Project Management & Collaboration",
-    subtitle: "Agile/Scrum ceremonies, sprint roadmaps & stakeholder alignment",
-    badge: "PM Core",
+    title: "Delivery Methodologies & SDLC",
+    subtitle: "Structured sprint execution across Agile, Scrum, Kanban & Waterfall models",
+    badge: "Methodologies",
     badgeClass: "pill-gold",
+    items: [
+      { name: "Agile", color: "#10b981", svg: makeSkillIcon("#064E3B", "#6EE7B7", "AG") },
+      { name: "Scrum", color: "#3b82f6", svg: makeSkillIcon("#1E3A8A", "#93C5FD", "SC") },
+      { name: "Kanban", color: "#0ea5e9", svg: makeSkillIcon("#0C4A6E", "#7DD3FC", "KB") },
+      { name: "Waterfall", color: "#6366f1", svg: makeSkillIcon("#312E81", "#A5B4FC", "WF") },
+      { name: "Hybrid SDLC", color: "#8b5cf6", svg: makeSkillIcon("#2E1065", "#DDD6FE", "SDLC") },
+      { name: "Sprint Planning", color: "#14b8a6", svg: makeSkillIcon("#134E4A", "#99F6E4", "SP") },
+      { name: "Backlog Grooming", color: "#f59e0b", svg: makeSkillIcon("#451A03", "#FDE68A", "BL") },
+      { name: "Release Management", color: "#e11d48", svg: makeSkillIcon("#4C0519", "#FDA4AF", "RM") },
+    ],
+  },
+  {
+    title: "Program Leadership & Governance",
+    subtitle: "End-to-end ownership from requirement discovery through post-launch SLA",
+    badge: "TPM Leadership",
+    badgeClass: "pill-accent",
+    items: [
+      { name: "Stakeholder Alignment", color: "#059669", svg: makeSkillIcon("#064E3B", "#A7F3D0", "SH") },
+      { name: "Risk & Mitigation", color: "#ef4444", svg: makeSkillIcon("#450A0A", "#FCA5A5", "RK") },
+      { name: "Resource Allocation", color: "#0284c7", svg: makeSkillIcon("#0C4A6E", "#BAE6FD", "RA") },
+      { name: "BRD / PRD / FRD", color: "#7c3aed", svg: makeSkillIcon("#2E1065", "#DDD6FE", "BRD") },
+      { name: "UAT & Go-Live", color: "#16a34a", svg: makeSkillIcon("#14532D", "#86EFAC", "UAT") },
+      { name: "KPI & SLA Tracking", color: "#d97706", svg: makeSkillIcon("#451A03", "#FCD34D", "KPI") },
+      { name: "Change Management", color: "#ec4899", svg: makeSkillIcon("#500724", "#FBCFE8", "CM") },
+      { name: "Client Demos", color: "#38bdf8", svg: makeSkillIcon("#082F49", "#7DD3FC", "CD") },
+    ],
+  },
+  {
+    title: "PM, Collaboration & AI Tooling",
+    subtitle: "Workflow orchestration, team communication & AI-accelerated delivery",
+    badge: "PM & AI Tools",
+    badgeClass: "pill-app",
     items: [
       { name: "Jira", color: "#2684ff", svg: `<svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0B1F44"/><path d="M16.5 7L24 14.5L19.5 19L15 14.5L19.5 10L15 7H16.5Z" fill="#2684FF"/><path d="M15 14.5L10.5 10L7 13.5L14.5 21L19 16.5L15 14.5Z" fill="#60A5FA"/></svg>` },
       { name: "Zoho", color: "#ef4444", svg: makeSkillIcon("#2A1215", "#FCA5A5", "ZH") },
       { name: "Trello", color: "#38bdf8", svg: `<svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#082F49"/><rect x="7" y="7" width="7" height="17" rx="2" fill="#38BDF8"/><rect x="18" y="7" width="7" height="11" rx="2" fill="#BAE6FD"/></svg>` },
       { name: "Slack", color: "#e879f9", svg: `<svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#2E1035"/><rect x="8" y="14" width="7" height="3.5" rx="1.7" fill="#36C5F0"/><rect x="17" y="14" width="7" height="3.5" rx="1.7" fill="#2EB67D"/><rect x="14" y="8" width="3.5" height="7" rx="1.7" fill="#E01E5A"/><rect x="14" y="17" width="3.5" height="7" rx="1.7" fill="#ECB22E"/></svg>` },
+      { name: "Git & GitHub", color: "#cbd5e1", svg: makeSkillIcon("#0F172A", "#F8FAFC", "GIT") },
+      { name: "Postman", color: "#fb923c", svg: makeSkillIcon("#431407", "#FDBA74", "PM") },
+      { name: "VS Code", color: "#38bdf8", svg: makeSkillIcon("#0F243B", "#38BDF8", "VS") },
+      { name: "AI Tools", color: "#a855f7", svg: makeSkillIcon("#23123A", "#D8B4FE", "AI") },
     ],
   },
   {
-    title: "eCommerce, Frontend & Testing",
-    subtitle: "Storefront customization, modern web & mobile UI frameworks",
-    badge: "Web & Mobile",
-    badgeClass: "pill-accent",
-    items: [
-      { name: "Shopify", color: "#95bf47", svg: makeSkillIcon("#1A2E05", "#BEF264", "SH") },
-      { name: "Liquid", color: "#38bdf8", svg: makeSkillIcon("#082F49", "#7DD3FC", "LQ") },
-      { name: "React", color: "#61dafb", svg: makeSkillIcon("#083344", "#67E8F9", "RE") },
-      { name: "Next.js", color: "#e2e8f0", svg: makeSkillIcon("#0F172A", "#F8FAFC", "NX") },
-      { name: "Flutter", color: "#38bdf8", svg: makeSkillIcon("#0C4A6E", "#7DD3FC", "FL") },
-      { name: "TypeScript", color: "#3178c6", svg: makeSkillIcon("#172554", "#93C5FD", "TS") },
-      { name: "JavaScript", color: "#facc15", svg: makeSkillIcon("#422006", "#FDE047", "JS") },
-      { name: "HTML & CSS", color: "#fb923c", svg: makeSkillIcon("#431407", "#FDBA74", "UI") },
-      { name: "Playwright", color: "#4ade80", svg: makeSkillIcon("#14532D", "#86EFAC", "PW") },
-    ],
-  },
-  {
-    title: "Backend, Databases & Cloud",
-    subtitle: "Technical architecture fluency across data & cloud releases",
-    badge: "Cloud & Data",
+    title: "Platforms, Cloud & Quality Assurance",
+    subtitle: "Technical architecture fluency across eCommerce, cloud & load readiness",
+    badge: "Tech & QA",
     badgeClass: "pill-app",
     items: [
+      { name: "Shopify & Liquid", color: "#95bf47", svg: makeSkillIcon("#1A2E05", "#BEF264", "SH") },
+      { name: "React & Next.js", color: "#61dafb", svg: makeSkillIcon("#083344", "#67E8F9", "RE") },
+      { name: "Flutter", color: "#38bdf8", svg: makeSkillIcon("#0C4A6E", "#7DD3FC", "FL") },
       { name: "AWS", color: "#f59e0b", svg: makeSkillIcon("#271C0B", "#FBBF24", "AWS") },
       { name: "MongoDB", color: "#22c55e", svg: makeSkillIcon("#0B2918", "#4ADE80", "MDB") },
       { name: "MySQL", color: "#38bdf8", svg: makeSkillIcon("#0C4A6E", "#BAE6FD", "SQL") },
-      { name: "Java", color: "#f97316", svg: makeSkillIcon("#431407", "#FDBA74", "JV") },
-      { name: "Python", color: "#38bdf8", svg: makeSkillIcon("#1E3A8A", "#FDE047", "PY") },
-    ],
-  },
-  {
-    title: "Developer, QA & AI Productivity",
-    subtitle: "Version control, API verification, load testing & AI workflows",
-    badge: "Quality & AI",
-    badgeClass: "pill-app",
-    items: [
-      { name: "Git", color: "#f97316", svg: makeSkillIcon("#431407", "#FB923C", "GIT") },
-      { name: "GitHub", color: "#cbd5e1", svg: makeSkillIcon("#0F172A", "#F8FAFC", "GH") },
-      { name: "Postman", color: "#fb923c", svg: makeSkillIcon("#431407", "#FDBA74", "PM") },
-      { name: "VS Code", color: "#38bdf8", svg: makeSkillIcon("#0F243B", "#38BDF8", "VS") },
       { name: "JMeter", color: "#fb7185", svg: makeSkillIcon("#2E111B", "#FDA4AF", "JM") },
-      { name: "AI Tools", color: "#a855f7", svg: makeSkillIcon("#23123A", "#D8B4FE", "AI") },
+      { name: "CRO & Speed", color: "#10b981", svg: makeSkillIcon("#064E3B", "#6EE7B7", "CRO") },
     ],
   },
 ];
@@ -183,7 +190,7 @@ function showToast(message) {
 /* Populate Hero Mini Brand Chips (clickable!) */
 function renderHeroMiniLogos() {
   const container = document.getElementById("heroMiniLogos");
-  const featuredNames = ["boAt Web", "Fila", "Nasher Miles", "Zydus", "Ovaltine", "Acerpure"];
+  const featuredNames = ["boAt", "Fila", "Nasher Miles", "Zydus", "Ovaltine", "Acerpure"];
   featuredNames.forEach((name) => {
     const project = PROJECTS.find((p) => p.name === name);
     if (!project) return;
@@ -681,7 +688,7 @@ function startSpecialtyRotator() {
     "React & Next.js Apps",
     "Flutter Mobile Products",
     "Agile Release Governance",
-    "47+ Shipped Digital Brands",
+    "46 Shipped Digital Brands",
   ];
   let idx = 0;
   setInterval(() => {
